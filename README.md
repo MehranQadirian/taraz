@@ -1,6 +1,6 @@
 <div dir="rtl">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="برنامه‌ریز کنکور ارشد کامپیوتر"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="برنامه‌ریز کنکور ارشد"></picture>
 
 <p align="center">برنامه‌ریزی کنید، مطالعه و تست را ثبت کنید و پیشرفت خود را ببینید.</p>
 <p align="center"><a href="https://github.com/mehranqadirian/taraz/releases/latest"><b>دانلود برای اندروید</b></a> | <a href="https://mehranqadirian.github.io/taraz/">وب‌سایت</a> | <a href="README.en.md">English</a></p>

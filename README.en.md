@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/icon.png" width="128" alt="App icon"></p>
-<h1 align="center">Konkur Planner</h1>
-<p align="center">A study planner for the Computer Engineering MSc entrance exam. The app is in Persian.</p>
+<h1 align="center">Konkur Planner - Taraz</h1>
+<p align="center">Study planner for the Master’s degree entrance exam. This application is in Persian.</p>
 <p align="center"><a href="https://github.com/mehranqadirian/taraz/releases/latest"><b>Download for Android</b></a> | <a href="https://mehranqadirian.github.io/taraz/">Website</a> | <a href="README.md">فارسی</a></p>
 
 ## <img src="assets/planner.svg" width="24" alt=""> Features
